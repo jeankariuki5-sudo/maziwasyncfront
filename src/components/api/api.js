@@ -15,7 +15,7 @@ const api = axios.create({
 api.interceptors.request.use((config) =>{
     // extract the acces token
     const access_token = localStorage.getItem("access_token")
-    if (access_token) {
+    if (access_token && !config.url.includes("core/auth/login/")) {
         config.headers.Authorization = `Bearer ${access_token}`
     }
     return config

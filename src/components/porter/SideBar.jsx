@@ -28,6 +28,16 @@ const SideBar = ({isOpen, setIsOpen}) => {
                 <i className="bi bi-speedometer2"></i>
                 Dashboard
                 </NavLink>
+
+                <NavLink to = {"/porter-dashboard/porter/collect-milk"} end className = {linkClass}>
+                <i className="bi bi-plus-circle"></i>
+                Collect Milk
+                </NavLink>
+
+                <NavLink to = {"/porter-dashboard/porter/collections"} end className = {linkClass}>
+                <i className="bi bi-list-check"></i>
+                My Collections
+                </NavLink>
             </nav>
         </div>
 

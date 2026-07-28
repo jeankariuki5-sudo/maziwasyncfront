@@ -13,6 +13,8 @@ import Login from './components/Login'
 import PorterDashboard from './components/porter/PorterDashboard'
 import ProtectedRoute from './components/context/ProtectedRoute'
 import PorterLayout from './components/porter/PorterLayout'
+import CollectMilk from './components/porter/CollectMilk'
+import MyCollections from './components/porter/MyCollections'
 
 
 function App() {
@@ -30,6 +32,8 @@ function App() {
         </ProtectedRoute>
         }>
         <Route path='' element = {<PorterDashboard/>}/>
+        <Route path='porter/collect-milk' element = {<CollectMilk/>}/>
+        <Route path='porter/collections' element = {<MyCollections/>}/>
         </Route>
 
 
